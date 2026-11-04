@@ -43,15 +43,16 @@
 					re_work_leave = "resigned";
 					re_cert = "Certification";
 					re_note = "Note";
-					re_note_mess = "Visa status: Intra-company transferee (until 2028-04-14)<br /><br />" +
+					re_note_mess = "Visa status: Engineer / Specialist in Humanities / International Services (until 2029-10-30)<br /><br />" +
 						"I am still learning Japanese, so I am not yet able to communicate directly in spoken Japanese. However, I can communicate in written Japanese.";
 					re_apply = "Reasons for applying, special skills, favorite etc.";
 					re_apply_mess = "I have been living in Japan for 4 years. During this time, I have continuously worked to improve my IT skills:<br />" +
-						"Languages: C#, VB.NET, Swift<br />" +
-						"Frameworks: .NET, ASP.NET Core, Blazor, WinForms, WPF, Entity Framework Core<br />" +
+						"Languages: C#, VB.NET, Swift, Kotlin<br />" +
+						"Frameworks: .NET, ASP.NET Core, ASP.NET REST API, Blazor, WinForms, WPF, Entity Framework Core<br />" +
 						"Databases: Microsoft SQL Server<br />" +
 						"SDK: Visual Studio, Git, GitHub<br />" +
-						"Cloud: Microsoft Azure, Google Cloud Platform<br /><br />" +
+						"Cloud: Microsoft Azure, Google Cloud Platform<br />" +
+						"Apps: iOS, Android<br /><br />" +
 						"Now I am solely responsible for supporting my company’s IT requirements, which has given me a great valuable experience. I look forward to applying my experience in the IT industry and working collaboratively with an IT team in Japan.";
 					re_remark = "Remarks";
 					re_remark_mess = "Since my current visa status is \"Intra-company Transferee\", I may need to change my visa if I receive an offer.";
@@ -65,6 +66,7 @@
 					cv_tech_frame = "Frameworks";
 					cv_tech_db = "Databases";
 					cv_tech_cloud = "Cloud Platforms";
+					cv_tech_apps = "Apps";
 					cv_tech_other = "Other Skills";
 
 					cv_job = "Job Experience";
@@ -206,15 +208,16 @@
 		public string re_work_leave { get; set; } = "退社";
 		public string re_cert { get; set; } = "免許・資格";
 		public string re_note { get; set; } = "その他特記すべき事項";
-		public string re_note_mess { get; set; } = "在留資格：企業內転勤 (2028年4月14日まで）<br /><br />" +
+		public string re_note_mess { get; set; } = "在留資格：技術・人文知識・国際業務 (2029年10月30日まで）<br /><br />" +
 			"私はまだ日本語を勉強しているため、現時点では日本語で直接会話することが難しいですが、書面での日本語によるコミュニケーションは可能です。";
 		public string re_apply { get; set; } = "志望の動機、特技、好きな学科、アピールポイントなど";
 		public string re_apply_mess { get; set; } = "日本に住んでから4年になります。この間、私は継続的にITスキルの向上に取り組んできました。<br />" +
-			"言語：C#, VB.NET, Swift<br />" +
-			"フレームワーク：.NET, ASP.NET Core, Blazor, WinForms, WPF, Entity Framework Core<br />" +
+			"言語：C#, VB.NET, Swift, Kotlin<br />" +
+			"フレームワーク：.NET, ASP.NET Core, ASP.NET REST API, Blazor, WinForms, WPF, Entity Framework Core<br />" +
 			"DB：Microsoft SQL Server<br />" +
 			"SDK：Visual Studio, Git, GitHub<br />" +
-			"クラウド：Microsoft Azure, Google Cloud Platform<br /><br />" +
+			"クラウド：Microsoft Azure, Google Cloud Platform<br />" +
+			"アプリ：iOS, Android<br /><br />" +
 			"現在、私は会社のIT要件を一人で支援しており、その経験は非常に貴重なものとなっています。これまでのIT業界での経験を活かし、日本のITチームと協力して働けることを楽しみにしています。";
 		public string re_remark { get; set; } = "本人希望記入欄";
 		public string re_remark_mess { get; set; } = "現在の在留資格は「企業内転勤」のため、もし内定をいただいた場合は、在留資格の変更が必要になる可能性があります。";
@@ -231,6 +234,7 @@
 		public string cv_tech_frame { get; set; } = "フレームワーク";
 		public string cv_tech_db { get; set; } = "DB";
 		public string cv_tech_cloud { get; set; } = "クラウド";
+		public string cv_tech_apps { get; set; } = "アプリ";
 		public string cv_tech_other { get; set; } = "その他";
 
 		public string cv_job { get; set; } = "職務経歴";
