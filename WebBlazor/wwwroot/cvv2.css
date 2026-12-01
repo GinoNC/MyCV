@@ -1,0 +1,40 @@
+﻿h1, h2, h3, h4, h5, h6 {
+    margin:0!important;
+}
+
+body {
+    padding:20px 0 50px 0!important;
+    height:initial!important;
+}
+
+.mainv2 {
+    width:1100px;
+    margin:0 auto 0 auto!important;
+    border:1px solid lightgray;
+    border-radius:10px;
+    padding:50px;
+}
+
+.headv2 {
+    padding:0 0 30px 0;
+    color:#2D5070;
+}
+
+.sectv2 {
+    margin:0 0 30px 0!important;
+}
+
+.topic {
+    padding:0 0 5px 0;
+    color:#2D5070;
+}
+.mess {
+    font-size:16px;
+    line-height:25px;
+}
+
+@media print {
+    .mainv2 {
+        border:0;
+    }
+}
