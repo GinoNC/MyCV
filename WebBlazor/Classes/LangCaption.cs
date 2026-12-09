@@ -47,12 +47,11 @@
 						"I am still learning Japanese, so I am not yet able to communicate directly in spoken Japanese. However, I can communicate in written Japanese.";
 					re_apply = "Reasons for applying, special skills, favorite etc.";
 					re_apply_mess = "I have been living in Japan for 4 years. During this time, I have continuously worked to improve my IT skills:<br />" +
-						"Languages: C#, VB.NET, Swift, Kotlin<br />" +
-						"Frameworks: .NET, ASP.NET Core, ASP.NET REST API, Blazor, WinForms, WPF, Entity Framework Core<br />" +
-						"Databases: Microsoft SQL Server<br />" +
-						"SDK: Visual Studio, Git, GitHub<br />" +
-						"Cloud: Microsoft Azure, Google Cloud Platform<br />" +
-						"Apps: iOS, Android<br /><br />" +
+						"Languages: C#, VB.NET, SQL, HTML5, CSS, Swift, Kotlin<br />" +
+						"Application development: .NET, ASP.NET Core, REST APIs, Blazor, WinForms, WPF, Entity Framework Core<br />" +
+						"Database & infrastructure: Microsoft SQL Server, Microsoft Azure, Google Cloud Platform, Google Workspace<br />" +
+						"Tools & platforms: Visual Studio, Git, GitHub, Xcode, Android Studio, iOS, Android<br />" +
+						"Engineering: Requirements analysis, system design, database design, system integration, testing, troubleshooting, legacy modernisation<br /><br />" +
 						"Now I am solely responsible for supporting my company’s IT requirements, which has given me a great valuable experience. I look forward to applying my experience in the IT industry and working collaboratively with an IT team in Japan.";
 					re_remark = "Remarks";
 					re_remark_mess = "Since my current visa status is \"Intra-company Transferee\", I may need to change my visa if I receive an offer.";
@@ -163,7 +162,6 @@
 					cv_adv = "Advanced Qualification";
 					cv_adv_obta = "obtained";
 
-
 					cv_pr = "Self Promotion";
 					cv_pr_mess = "Now I am solely responsible for all IT systems within the company, so I take a conservative and risk‑aware approach when handling system related matters:<br />" +
 						"- Using mature and proven technologies<br />" +
@@ -173,6 +171,15 @@
 						"My recent exploration involves deploying websites using AI. AI can significantly improve coding efficiency, but the final product still requires human review and refine. I believe that \"Human‑AI collaboration\" will become a major trend in the future.<br /><br />" +
 						"I am studying Japanese and BSc(Hons) Computing Degree, and I look forward a long term career in Japan.<br /><br />" +
 						"I understand that Japanese communication is very important, and this is a significant weakness for me. I will work hard to overcome it, and I will never disappoint those who give me an opportunity in the future.";
+
+					ne_trans = "Transport Time";
+					ne_transin = "40 mins";
+					ne_partner = "Marital status";
+					ne_partner_yes = "Married";
+					ne_partner_no = "";
+					ne_family = "Family";
+					ne_familyin = "No kids";
+
 					break;
 
 				default:
@@ -212,12 +219,11 @@
 			"私はまだ日本語を勉強しているため、現時点では日本語で直接会話することが難しいですが、書面での日本語によるコミュニケーションは可能です。";
 		public string re_apply { get; set; } = "志望の動機、特技、好きな学科、アピールポイントなど";
 		public string re_apply_mess { get; set; } = "日本に住んでから4年になります。この間、私は継続的にITスキルの向上に取り組んできました。<br />" +
-			"言語：C#, VB.NET, Swift, Kotlin<br />" +
-			"フレームワーク：.NET, ASP.NET Core, ASP.NET REST API, Blazor, WinForms, WPF, Entity Framework Core<br />" +
-			"DB：Microsoft SQL Server<br />" +
-			"SDK：Visual Studio, Git, GitHub<br />" +
-			"クラウド：Microsoft Azure, Google Cloud Platform<br />" +
-			"アプリ：iOS, Android<br /><br />" +
+			"言語：C#, VB.NET, SQL, HTML5, CSS, Swift, Kotlin<br />" +
+			"アプリケーション開発：.NET, ASP.NET Core, REST APIs, Blazor, WinForms, WPF, Entity Framework Core<br />" +
+			"DBとインフラストラクチャ：Microsoft SQL Server, Microsoft Azure, Google Cloud Platform, Google Workspace<br />" +
+			"ツールとプラットフォーム：Visual Studio, Git, GitHub, Xcode, Android Studio, iOS, Android<br />" +
+			"エンジニアリング：Requirements analysis, system design, database design, system integration, testing, troubleshooting, legacy modernisation<br /><br />" +
 			"現在、私は会社のIT要件を一人で支援しており、その経験は非常に貴重なものとなっています。これまでのIT業界での経験を活かし、日本のITチームと協力して働けることを楽しみにしています。";
 		public string re_remark { get; set; } = "本人希望記入欄";
 		public string re_remark_mess { get; set; } = "現在の在留資格は「企業内転勤」のため、もし内定をいただいた場合は、在留資格の変更が必要になる可能性があります。";
@@ -340,5 +346,13 @@
 			"最近では、AI を活用したウェブサイトの構築にも取り組んでいます。AI はコーディング効率を大幅に向上させますが、最終的な成果物には人による確認と調整が不可欠です。「人とAIの協働」は今後大きな潮流になると考えています。<br /><br />" +
 			"現在、日本語とコンピューティング学士課程（BSc(Hons) Computing Degree）を学んでおり、日本で長期的なキャリアを築くことを目指しています。<br /><br />" +
 			"日本語でのコミュニケーションが非常に重要であることを理解しています。これは自分にとって大きな弱点ですが、努力を重ねて必ず克服します。将来、私に機会を与えてくださる方を決して失望させません。";
+
+		public string ne_trans { get; set; } = "通勤時間";
+		public string ne_transin { get; set; } = "40分";
+		public string ne_partner { get; set; } = "配偶者";
+		public string ne_partner_yes { get; set; } = "有";
+		public string ne_partner_no { get; set; } = "/ 無";
+		public string ne_family { get; set; } = "扶養家族数（配偶者を除く）";
+		public string ne_familyin { get; set; } = "0人";
 	}
 }
