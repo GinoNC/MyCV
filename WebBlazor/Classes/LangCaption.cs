@@ -47,7 +47,7 @@
 						"I am still learning Japanese, so I am not yet able to communicate directly in spoken Japanese. However, I can communicate in written Japanese.";
 					re_apply = "Reasons for applying, special skills, favorite etc.";
 					re_apply_mess = "I have been living in Japan for 4 years. During this time, I have continuously worked to improve my IT skills:<br />" +
-						"Languages: C#, VB.NET, SQL, HTML5, CSS, Swift, Kotlin<br />" +
+						"Programming Languages: C#, VB.NET, SQL, HTML5, CSS, Swift, Kotlin<br />" +
 						"Application development: .NET, ASP.NET Core, REST APIs, Blazor, WinForms, WPF, Entity Framework Core<br />" +
 						"Database & infrastructure: Microsoft SQL Server, Microsoft Azure, Google Cloud Platform, Google Workspace<br />" +
 						"Tools & platforms: Visual Studio, Git, GitHub, Xcode, Android Studio, iOS, Android<br />" +
@@ -62,11 +62,12 @@
 						"In 2026, I have completely upgraded the internal system’s framework and coding, improved the system's response speed and making modularization for easier applying ad hoc patch.";
 					cv_tech = "Technical Skills";
 					cv_tech_lang = "Programming Languages";
-					cv_tech_frame = "Frameworks";
-					cv_tech_db = "Databases";
+					cv_tech_frame = "Application development";
+					cv_tech_db = "Database & infrastructure";
 					cv_tech_cloud = "Cloud Platforms";
 					cv_tech_apps = "Apps";
-					cv_tech_other = "Other Skills";
+					cv_tech_plat = "Tools & platforms";
+					cv_tech_other = "Engineering";
 
 					cv_job = "Job Experience";
 					cv_job_now = "now";
@@ -237,11 +238,12 @@
 			"2026年には、社内システムのフレームワークとコードを全面的にアップグレードし、システムの応答速度を向上させるとともに、アドホックなパッチを容易に適用できるようモジュール化を進めました。";
 		public string cv_tech { get; set; } = "技術スキル";
 		public string cv_tech_lang { get; set; } = "言語";
-		public string cv_tech_frame { get; set; } = "フレームワーク";
-		public string cv_tech_db { get; set; } = "DB";
+		public string cv_tech_frame { get; set; } = "アプリケーション開発";
+		public string cv_tech_db { get; set; } = "DBとインフラストラクチャ";
 		public string cv_tech_cloud { get; set; } = "クラウド";
 		public string cv_tech_apps { get; set; } = "アプリ";
-		public string cv_tech_other { get; set; } = "その他";
+		public string cv_tech_plat { get; set; } = "ツールとプラットフォーム";
+		public string cv_tech_other { get; set; } = "エンジニアリング";
 
 		public string cv_job { get; set; } = "職務経歴";
 		public string cv_job_now { get; set; } = "現在";
